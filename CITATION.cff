@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "For an individual note, cite the author, title, date and archived version or exact GitHub commit."
+title: "Project Swanson research notes"
+authors:
+  - family-names: "Alvarez"
+    given-names: "Hector"
+repository-code: "https://github.com/kyrieheard/swanson-notes"
