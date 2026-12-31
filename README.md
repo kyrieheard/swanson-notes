@@ -12,6 +12,8 @@ These short notes document practical checks on public data. Each includes the or
 
 *31 December 2026 · Space physics · Data processing*
 
+[Archived note and code on Zenodo](https://doi.org/10.5281/zenodo.25839988) · [How to cite this note](notes/001-voyager-header/#citation-and-reuse)
+
 ## Using this collection
 
 For the current version, open a note above. To reference the exact version you read, use its GitHub commit link or the archived version listed with the note. Each note credits the people and institutions behind its source data.

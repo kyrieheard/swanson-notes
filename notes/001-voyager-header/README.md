@@ -2,7 +2,7 @@
 
 **Hector Alvarez · Project Swanson**
 
-Technical note 001 · 31 December 2026 · No peer review
+Technical note 001 · 31 December 2026 · No peer review · [Version 1.0 on Zenodo](https://doi.org/10.5281/zenodo.25839988)
 
 One extra record changes which frequency looks strongest in a Voyager 1 recording. The spacecraft measured the same signal in both calculations. The difference comes from where the reader starts.
 
@@ -40,3 +40,9 @@ We selected an unusually clear example after screening other files. It shows how
 **Data credit.** W. S. Kurth and L. J. Granroth, [Voyager 1 PWS raw waveform data](https://doi.org/10.17189/1519903), NASA Planetary Data System, volume VGPW_1001, product VG1P04C6198610. NASA/JPL-Caltech and the University of Iowa. The DOI identifies the source dataset.
 
 **Methods disclosure.** Project Swanson used AI assistance for the analysis, code and writing. A separate Fourier calculation reproduced both peaks.
+
+## Citation and reuse
+
+Alvarez, H. (2026). *Voyager 1 plasma waves: how a 1,024-byte header changes the strongest frequency bin* (Version 1.0). Project Swanson, Technical note 001. Zenodo. https://doi.org/10.5281/zenodo.25839988
+
+The [archived note and Python script](https://zenodo.org/records/25839988) are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). If this check informs your work, please cite the note. If you use the underlying measurements, please also cite [the NASA dataset](https://doi.org/10.17189/1519903).
